@@ -1,37 +1,50 @@
 # Chapter 3 Review
 
+===
+je - Jump if the value were equal
+jg - Jump if the second value was greater than the first value
+jge - Jump if the second value was greater than or equal to the first value
+jl - Jump if the second value was less than the first value
+jle - Jump if the second value was less than or equal to the first value
+jmp - Jump no matter what. **This does not need to be preceeded by a comparison**
+
 ## Know the concepts
 
 - What does if mean if a line in the program starts with the '#' character?
 
-
+    I means it's a comment
 
 
 - What is the difference between an assembly language file and an object code file?
 
-
+    an assembly language is humam readble and a object file is the compiled version of
+    an asssemble file for example
 
 
 - What does a the linker do?
 
+    the linker makes the object file a excutable program.
 
 
 - How do you check the result status code of the last program you ran?
 
+    you could run `echo $?`
 
 
 - What is the difference between `movl $1, %eax` and `movl 1, %eax`?
 
+    the first one moves 1 to eax and the second one causes a segmentation fault trying to read 4 bytes from memory address
 
 
 - Which register holds the system call number?
 
+    %eax holds the system call
 
 
 
 - What are indexes used for?
 
-
+    to make the navegation inside a data type more easy
 
 
 - If I issued the command `movl data_itens(,%edi,4), %eax` and data_items was address 3634 and `%edi` held the value 13, what address would you be using to move into `%eax`?
